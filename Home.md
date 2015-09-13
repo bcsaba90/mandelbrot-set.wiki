@@ -7,9 +7,9 @@ There are no project file or makefiles, simply compile all of the files, under L
 g++ *.cpp
 ## Run:
 Just run the generated binary file, under Linux this can be done:  
-./a.out
+./a.out name_of_file.frak
 
 ## To-do:
-- Read all of the data needed to render a Mandelbrot or Julia fractal from a file. The file name (or the name of the entry) should be given to the program at startup. Goal is to make it simpler to store "good" renders and to not have to recompile the program to create a new fractal image.
+- Test file parsing fractals, replace old C-style code (atoi, atof, etc.) in the parser to C++ equivalents.
 - Introduce (platform independent) multi-threading to make the program run faster. Probably each thread should render each (t + i*n)-th row, where n is the number of thread t is the index of the thread (indexing goes from 0 to n-1) and i is a loop variable which goes up until height of the image is reached.
 - Find more todos
